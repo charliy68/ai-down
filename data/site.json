@@ -1,21 +1,21 @@
 {
   "meta": {
     "name": "AI快讯雷达",
-    "generated_at": "2026-11-28T04:54:44.948Z",
+    "generated_at": "2026-11-29T03:55:02.646Z",
     "timezone": "Asia/Shanghai",
     "site_url": "https://radar.yuedu.biz",
     "schedule": "07:30",
     "health": "ok",
     "stale_after_hours": 30,
     "raw_count": 166,
-    "shortlisted_count": 25,
-    "inserted_count": 25,
+    "shortlisted_count": 24,
+    "inserted_count": 24,
     "total_items": 500,
     "strong_items": 26,
     "paper_items": 258,
     "source_success": 8,
     "source_attempted": 8,
-    "duration_seconds": 69.4
+    "duration_seconds": 57.4
   },
   "brief": {
     "headline": "生产信号集中在「通用企业工作流」",
