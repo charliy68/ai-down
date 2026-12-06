@@ -1,21 +1,21 @@
 {
   "meta": {
     "name": "AI快讯雷达",
-    "generated_at": "2026-12-05T04:40:46.355Z",
+    "generated_at": "2026-12-06T04:13:14.177Z",
     "timezone": "Asia/Shanghai",
     "site_url": "https://radar.yuedu.biz",
     "schedule": "07:30",
     "health": "ok",
     "stale_after_hours": 30,
     "raw_count": 166,
-    "shortlisted_count": 29,
-    "inserted_count": 29,
+    "shortlisted_count": 23,
+    "inserted_count": 23,
     "total_items": 500,
     "strong_items": 32,
-    "paper_items": 282,
+    "paper_items": 281,
     "source_success": 8,
     "source_attempted": 8,
-    "duration_seconds": 75.3
+    "duration_seconds": 58
   },
   "brief": {
     "headline": "生产信号集中在「通用企业工作流」",
@@ -31,7 +31,7 @@
     {
       "key": "product",
       "label": "产品发布",
-      "count": 176
+      "count": 177
     },
     {
       "key": "pilot",
@@ -41,7 +41,7 @@
     {
       "key": "production",
       "label": "生产部署",
-      "count": 36
+      "count": 35
     },
     {
       "key": "scale",
@@ -51,6 +51,34 @@
   ],
   "trends": [],
   "items": [
+    {
+      "id": "aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L2pvaW50LXN0YXRlbWVudC1yZWNlbnQtYWR2YW5jZXMtY3J5cHRvZ3JhcGh5",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "title_zh": "",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "published_at": "2026-12-05T09:00:00.000Z",
+      "source_id": "openai-news",
+      "source_name": "OpenAI News",
+      "source_type": "product_update",
+      "primary_source": true,
+      "stage": "product",
+      "evidence_grade": "C",
+      "evidence_score": 67,
+      "evidence_reason": "一手来源",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "why_it_matters": "一手来源",
+      "method": "",
+      "result": "",
+      "sector": "跨行业",
+      "workflow": "",
+      "metric": "",
+      "metric_label": "",
+      "opportunity": "",
+      "topics": [
+        "产品发布"
+      ],
+      "ai_analyzed": false
+    },
     {
       "id": "aHR0cHM6Ly9naXRodWIuY29tL2NyZXdBSUluYy9jcmV3QUkvcmVsZWFzZXMvdGFnLzEuMTUuNTA",
       "title": "crewAIInc/crewAI 1.15.50",
@@ -14020,34 +14048,6 @@
       "opportunity": "",
       "topics": [
         "产品发布"
-      ],
-      "ai_analyzed": false
-    },
-    {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2MTEuMTAxNzh2MQ",
-      "title": "The Storage View Of KV Cache: Characterizing Cache Behavior Across LLM Workloads",
-      "title_zh": "",
-      "url": "https://arxiv.org/abs/2611.10178v1",
-      "published_at": "2026-11-06T19:58:58Z",
-      "source_id": "arxiv-ai-workflow",
-      "source_name": "arXiv · AI 与业务工作流",
-      "source_type": "paper",
-      "primary_source": true,
-      "stage": "production",
-      "evidence_grade": "C",
-      "evidence_score": 69,
-      "evidence_reason": "一手来源；进入生产或真实流量",
-      "summary": "Modern LLM serving increasingly extends KV caches beyond GPU memory into host DRAM, SSDs, and remote storage, yet these stores remain largely governed by workload-agnostic policies such as LRU and fixed TTLs. We ask what execution context is needed by storage to make retention, reclamation, and placement decisions across heterogeneous workloads. We characterize KV-cache reuse, lifetime, and footprint at block granularity across 11 production and public traces spanning chat, API serving, RAG, coding agents, tool-using agents, and multi-lineage workflows. We examine reuse sources, recurrence tim",
-      "why_it_matters": "一手来源；进入生产或真实流量",
-      "method": "",
-      "result": "",
-      "sector": "跨行业",
-      "workflow": "",
-      "metric": "",
-      "metric_label": "",
-      "opportunity": "",
-      "topics": [
-        "生产部署"
       ],
       "ai_analyzed": false
     }
