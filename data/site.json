@@ -1,21 +1,21 @@
 {
   "meta": {
     "name": "AI快讯雷达",
-    "generated_at": "2026-12-11T12:15:33.100Z",
+    "generated_at": "2026-12-12T12:26:52.918Z",
     "timezone": "Asia/Shanghai",
     "site_url": "https://radar.yuedu.biz",
     "schedule": "07:30",
     "health": "ok",
     "stale_after_hours": 30,
-    "raw_count": 166,
-    "shortlisted_count": 57,
-    "inserted_count": 40,
+    "raw_count": 136,
+    "shortlisted_count": 25,
+    "inserted_count": 25,
     "total_items": 500,
     "strong_items": 38,
-    "paper_items": 283,
-    "source_success": 8,
+    "paper_items": 282,
+    "source_success": 7,
     "source_attempted": 8,
-    "duration_seconds": 88.5
+    "duration_seconds": 66.5
   },
   "brief": {
     "headline": "生产信号集中在「通用企业工作流」",
@@ -26,12 +26,12 @@
     {
       "key": "research",
       "label": "论文/技术",
-      "count": 273
+      "count": 272
     },
     {
       "key": "product",
       "label": "产品发布",
-      "count": 179
+      "count": 182
     },
     {
       "key": "pilot",
@@ -41,16 +41,128 @@
     {
       "key": "production",
       "label": "生产部署",
-      "count": 37
+      "count": 36
     },
     {
       "key": "scale",
       "label": "规模化",
-      "count": 7
+      "count": 6
     }
   ],
   "trends": [],
   "items": [
+    {
+      "id": "aHR0cHM6Ly9naXRodWIuY29tL2xhbmdjaGFpbi1haS9sYW5nZ3JhcGgvcmVsZWFzZXMvdGFnLzEuMy4z",
+      "title": "langchain-ai/langgraph 1.3.3",
+      "title_zh": "",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.3",
+      "published_at": "2026-12-12T00:30:23Z",
+      "source_id": "github-agent-releases",
+      "source_name": "GitHub · Agent 框架版本发布",
+      "source_type": "product_update",
+      "primary_source": true,
+      "stage": "product",
+      "evidence_grade": "C",
+      "evidence_score": 67,
+      "evidence_reason": "一手来源",
+      "summary": "Changes since 1.3.2 release(langgraph): 1.3.3 (10141) feat(langgraph): deprecate v3 event streaming (10137) fix(langgraph): let two runs on one TranscriptChannel thread both finish (10109) fix(langgraph): stop an async run once one of its saves has failed (10139) test(langgraph): cover going back in time on a TranscriptChannel thread (10115) fix(cli): require langgraph-api 0.20.1 or newer in the inmem extra (10113) fix(langgraph): only project finalized AIMessages into run.messages (9226)",
+      "why_it_matters": "一手来源",
+      "method": "",
+      "result": "",
+      "sector": "跨行业",
+      "workflow": "",
+      "metric": "",
+      "metric_label": "",
+      "opportunity": "",
+      "topics": [
+        "产品发布"
+      ],
+      "ai_analyzed": false
+    },
+    {
+      "id": "aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L2ludHJvZHVjaW5nLWdwdC02LTMtYXN0cmE",
+      "title": "Introducing GPT‑6.3 Astra",
+      "title_zh": "",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "published_at": "2026-12-11T19:00:00.000Z",
+      "source_id": "openai-news",
+      "source_name": "OpenAI News",
+      "source_type": "product_update",
+      "primary_source": true,
+      "stage": "product",
+      "evidence_grade": "C",
+      "evidence_score": 67,
+      "evidence_reason": "一手来源",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "why_it_matters": "一手来源",
+      "method": "",
+      "result": "",
+      "sector": "跨行业",
+      "workflow": "",
+      "metric": "",
+      "metric_label": "",
+      "opportunity": "",
+      "topics": [
+        "产品发布"
+      ],
+      "ai_analyzed": false
+    },
+    {
+      "id": "aHR0cHM6Ly9naXRodWIuY29tL2NyZXdBSUluYy9jcmV3QUkvcmVsZWFzZXMvdGFnLzEuMTUuNTI",
+      "title": "crewAIInc/crewAI 1.15.52",
+      "title_zh": "",
+      "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.52",
+      "published_at": "2026-12-11T18:52:28Z",
+      "source_id": "github-agent-releases",
+      "source_name": "GitHub · Agent 框架版本发布",
+      "source_type": "product_update",
+      "primary_source": true,
+      "stage": "product",
+      "evidence_grade": "C",
+      "evidence_score": 67,
+      "evidence_reason": "一手来源",
+      "summary": " What's Changed Features - Add native async execution to JevDecisionTool - Wire notebooks into rag data type discovery - Graduate conversational agents and agent projects from experimental - Add decision predicate guardrail - Add deterministic comparison of persisted flow states - Add crewai flow states to list a flow's persisted states - Add Jev Score questions - Add confidence-aware route selector for Jev Choice results - Add hosted tool search with async tool execution on Responses - Add read-only inspection of a persisted flow state - Read base URL for serper, brave, serply, and tavily fro",
+      "why_it_matters": "一手来源",
+      "method": "",
+      "result": "",
+      "sector": "跨行业",
+      "workflow": "",
+      "metric": "",
+      "metric_label": "",
+      "opportunity": "",
+      "topics": [
+        "产品发布"
+      ],
+      "ai_analyzed": false
+    },
+    {
+      "id": "aHR0cHM6Ly9hd3MuYW1hem9uLmNvbS9ibG9ncy9tYWNoaW5lLWxlYXJuaW5nL2ludHJvZHVjaW5nLWNsYXVkZS1tYW5hZ2VkLWFnZW50cy1mb3ItYW1hem9uLWJlZHJvY2stcHJldmlldw",
+      "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+      "title_zh": "",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview",
+      "published_at": "2026-12-11T16:12:47.000Z",
+      "source_id": "aws-ml-blog",
+      "source_name": "AWS ML Blog",
+      "source_type": "product_update",
+      "primary_source": true,
+      "stage": "product",
+      "evidence_grade": "C",
+      "evidence_score": 67,
+      "evidence_reason": "一手来源",
+      "summary": "Claude Managed Agents for Amazon Bedrock is now in preview. Anthropic's managed agent loop runs as an AWS service: model calls run under an IAM role in your account, tools run in an environment you control, and private systems are reached through AgentCore Gateway. We explain how it works and walk through building your first agent.",
+      "why_it_matters": "一手来源",
+      "method": "",
+      "result": "",
+      "sector": "跨行业",
+      "workflow": "",
+      "metric": "",
+      "metric_label": "",
+      "opportunity": "",
+      "topics": [
+        "产品发布"
+      ],
+      "ai_analyzed": false
+    },
     {
       "id": "aHR0cHM6Ly9naXRodWIuY29tL2xhbmdjaGFpbi1haS9sYW5nZ3JhcGgvcmVsZWFzZXMvdGFnL2NsaSUzRCUzRDAuNS4x",
       "title": "langchain-ai/langgraph cli==0.5.1",
@@ -66,6 +178,34 @@
       "evidence_score": 67,
       "evidence_reason": "一手来源",
       "summary": "Changes since cli==0.5.0 release(cli): 0.5.1 (10114) fix(cli): require langgraph-api 0.20.1 or newer in the inmem extra (10113) fix(cli): honor --agent-server-type for --image-uri and --push-to on data planes (9944) chore(deps): bump the minor-and-patch group in /libs/cli/js-monorepo-example with 3 updates (10055) chore(deps): bump the minor-and-patch group in /libs/cli/js-examples with 3 updates (10059) chore(deps): bump langgraph-api from 0.19.1 to 0.19.3 in /libs/cli in the minor-and-patch group (10060)",
+      "why_it_matters": "一手来源",
+      "method": "",
+      "result": "",
+      "sector": "跨行业",
+      "workflow": "",
+      "metric": "",
+      "metric_label": "",
+      "opportunity": "",
+      "topics": [
+        "产品发布"
+      ],
+      "ai_analyzed": false
+    },
+    {
+      "id": "aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2luZXNzL2N1c3RvbWVyLXN0b3JpZXMvbW96aWxsYS1maXJlZm94LXNlY3VyaXR5",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "title_zh": "",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "published_at": "2026-12-11T00:00:00.000Z",
+      "source_id": "openai-news",
+      "source_name": "OpenAI News",
+      "source_type": "product_update",
+      "primary_source": true,
+      "stage": "product",
+      "evidence_grade": "C",
+      "evidence_score": 67,
+      "evidence_reason": "一手来源",
+      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
       "why_it_matters": "一手来源",
       "method": "",
       "result": "",
@@ -13910,146 +14050,6 @@
         "产品发布"
       ],
       "ai_analyzed": false
-    },
-    {
-      "id": "aHR0cHM6Ly9hd3MuYW1hem9uLmNvbS9ibG9ncy9tYWNoaW5lLWxlYXJuaW5nL29wZW5mb2xkMy1vbi1hbWF6b24tc2FnZW1ha2VyLWp1bXBzdGFydC1wcmVkaWN0LWJpb21vbGVjdWxhci1zdHJ1Y3R1cmVz",
-      "title": "OpenFold3 on Amazon SageMaker JumpStart: Predict biomolecular structures",
-      "title_zh": "",
-      "url": "https://aws.amazon.com/blogs/machine-learning/openfold3-on-amazon-sagemaker-jumpstart-predict-biomolecular-structures",
-      "published_at": "2026-11-13T21:53:40.000Z",
-      "source_id": "aws-ml-blog",
-      "source_name": "AWS ML Blog",
-      "source_type": "product_update",
-      "primary_source": true,
-      "stage": "product",
-      "evidence_grade": "C",
-      "evidence_score": 67,
-      "evidence_reason": "一手来源",
-      "summary": "Deploy OpenFold3-preview from Amazon SageMaker JumpStart to predict 3D structures of proteins, DNA, RNA, and ligand complexes in your own AWS account. The post covers asynchronous inference, multi-GPU parallelism, bringing your own MSAs for accuracy and privacy, and scaling to zero to reduce cost.",
-      "why_it_matters": "一手来源",
-      "method": "",
-      "result": "",
-      "sector": "跨行业",
-      "workflow": "",
-      "metric": "",
-      "metric_label": "",
-      "opportunity": "",
-      "topics": [
-        "产品发布"
-      ],
-      "ai_analyzed": false
-    },
-    {
-      "id": "aHR0cHM6Ly9hd3MuYW1hem9uLmNvbS9ibG9ncy9tYWNoaW5lLWxlYXJuaW5nL2Nvc3Qtb3B0aW1pemluZy1hc3NlbWJseWFpLXNwZWVjaC10by10ZXh0LWluZmVyZW5jZS1vbi1hd3Mtd2l0aC1hbWF6b24tZWMyLXNwb3Q",
-      "title": "Cost-optimizing AssemblyAI speech-to-text inference on AWS with Amazon EC2 Spot",
-      "title_zh": "",
-      "url": "https://aws.amazon.com/blogs/machine-learning/cost-optimizing-assemblyai-speech-to-text-inference-on-aws-with-amazon-ec2-spot",
-      "published_at": "2026-11-13T19:35:35.000Z",
-      "source_id": "aws-ml-blog",
-      "source_name": "AWS ML Blog",
-      "source_type": "product_update",
-      "primary_source": true,
-      "stage": "scale",
-      "evidence_grade": "C",
-      "evidence_score": 73,
-      "evidence_reason": "一手来源；披露量化指标；规模化信号",
-      "summary": "Learn how AssemblyAI runs cost-optimized speech-to-text inference at scale on AWS, using Amazon ECS, Amazon EC2 Spot GPU instances, and an Amazon SQS-based retry architecture to achieve 70% cost savings while maintaining SLA commitments across European Regions.",
-      "why_it_matters": "一手来源；披露量化指标；规模化信号",
-      "method": "",
-      "result": "",
-      "sector": "跨行业",
-      "workflow": "",
-      "metric": "",
-      "metric_label": "",
-      "opportunity": "",
-      "topics": [
-        "规模化"
-      ],
-      "ai_analyzed": false
-    },
-    {
-      "id": "aHR0cHM6Ly9hd3MuYW1hem9uLmNvbS9ibG9ncy9tYWNoaW5lLWxlYXJuaW5nL2Nvc3QtYXR0cmlidXRpb24tYW5kLWNvbnRyb2xzLWZvci1haS1kZXZlbG9wZXItYW5kLXByb2R1Y3Rpdml0eS10b29scy1vbi1hbWF6b24tYmVkcm9jaw",
-      "title": "Cost attribution and controls for AI developer and productivity tools on Amazon Bedrock",
-      "title_zh": "",
-      "url": "https://aws.amazon.com/blogs/machine-learning/cost-attribution-and-controls-for-ai-developer-and-productivity-tools-on-amazon-bedrock",
-      "published_at": "2026-11-13T18:44:02.000Z",
-      "source_id": "aws-ml-blog",
-      "source_name": "AWS ML Blog",
-      "source_type": "product_update",
-      "primary_source": true,
-      "stage": "product",
-      "evidence_grade": "C",
-      "evidence_score": 67,
-      "evidence_reason": "一手来源",
-      "summary": "Amazon Bedrock provides built-in, zero-instrumentation cost attribution that traces every inference call back to the IAM principal that made it. This post shows how to attribute per-user Bedrock costs for AI developer and productivity tools using IAM Identity Center, session tags, and CUR 2.0, and how to enforce per-user usage limits.",
-      "why_it_matters": "一手来源",
-      "method": "",
-      "result": "",
-      "sector": "跨行业",
-      "workflow": "",
-      "metric": "",
-      "metric_label": "",
-      "opportunity": "",
-      "topics": [
-        "产品发布"
-      ],
-      "ai_analyzed": false
-    },
-    {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2MTEuMTg1MTd2MQ",
-      "title": "OpenLayout: An Open and Agentic-Driven Platform for Holistic VLSI Physical Design and Benchmarking",
-      "title_zh": "",
-      "url": "https://arxiv.org/abs/2611.18517v1",
-      "published_at": "2026-11-13T18:36:22Z",
-      "source_id": "arxiv-ai-workflow",
-      "source_name": "arXiv · AI 与业务工作流",
-      "source_type": "paper",
-      "primary_source": true,
-      "stage": "research",
-      "evidence_grade": "C",
-      "evidence_score": 67,
-      "evidence_reason": "一手来源",
-      "summary": "Physical design automation of very large-scale integrated circuits (VLSI) has made significant strides, progressing from single-stage placement and routing toward increasingly integrated full-flow implementation. Yet, existing approaches struggle with the vast design space optimization (DSO) arising from diverse technology nodes, circuit designs, and varied constraints. The substantial runtime of physical-design tools further exacerbates this challenge, leaving industrial workflows heavily dependent on experienced engineers to navigate the design space and achieve power, performance, and area ",
-      "why_it_matters": "一手来源",
-      "method": "",
-      "result": "",
-      "sector": "跨行业",
-      "workflow": "",
-      "metric": "",
-      "metric_label": "",
-      "opportunity": "",
-      "topics": [
-        "论文/技术"
-      ],
-      "ai_analyzed": false
-    },
-    {
-      "id": "aHR0cHM6Ly9hd3MuYW1hem9uLmNvbS9ibG9ncy9tYWNoaW5lLWxlYXJuaW5nL2J1aWxkLWEtbW9kZWwtaW1wcm92ZW1lbnQtZmx5d2hlZWwtd2l0aC1hbWF6b24tc2FnZW1ha2VyLWh5cGVycG9kLWRhdGEtY2FwdHVyZQ",
-      "title": "Build a model improvement flywheel with Amazon SageMaker HyperPod Data Capture",
-      "title_zh": "",
-      "url": "https://aws.amazon.com/blogs/machine-learning/build-a-model-improvement-flywheel-with-amazon-sagemaker-hyperpod-data-capture",
-      "published_at": "2026-11-13T18:01:15.000Z",
-      "source_id": "aws-ml-blog",
-      "source_name": "AWS ML Blog",
-      "source_type": "product_update",
-      "primary_source": true,
-      "stage": "production",
-      "evidence_grade": "C",
-      "evidence_score": 69,
-      "evidence_reason": "一手来源；进入生产或真实流量",
-      "summary": "Amazon SageMaker HyperPod Data Capture records live inference inputs and outputs to Amazon S3. This post walks through one end-to-end example: capturing a support router's production traffic, surfacing a new-product blind spot with Amazon Athena, fine-tuning on the captured data with the HyperPod training operator, and measuring the before-and-after lift.",
-      "why_it_matters": "一手来源；进入生产或真实流量",
-      "method": "",
-      "result": "",
-      "sector": "跨行业",
-      "workflow": "",
-      "metric": "",
-      "metric_label": "",
-      "opportunity": "",
-      "topics": [
-        "生产部署"
-      ],
-      "ai_analyzed": false
     }
   ],
   "sources": [
@@ -14076,9 +14076,9 @@
       "name": "GitHub · 活跃 AI Agent 项目",
       "source_type": "agent_project",
       "primary": true,
-      "status": "ok",
-      "count": 30,
-      "error": ""
+      "status": "error",
+      "count": 0,
+      "error": "Error: HTTP 403 https://api.github.com/search/repositories?q=topic%3Aai-agent%20topic%3Allm%20pushed%3A%3E2026-08-01&sort=stars&order=desc&per_page=30"
     },
     {
       "id": "github-agent-releases",
