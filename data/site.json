@@ -1,25 +1,25 @@
 {
   "meta": {
     "name": "AI快讯雷达",
-    "generated_at": "2026-12-20T02:14:00.073Z",
+    "generated_at": "2026-12-21T02:31:30.856Z",
     "timezone": "Asia/Shanghai",
     "site_url": "https://radar.yuedu.biz",
     "schedule": "07:30",
     "health": "ok",
     "stale_after_hours": 30,
     "raw_count": 166,
-    "shortlisted_count": 24,
-    "inserted_count": 24,
+    "shortlisted_count": 28,
+    "inserted_count": 28,
     "total_items": 500,
-    "strong_items": 38,
-    "paper_items": 295,
+    "strong_items": 37,
+    "paper_items": 296,
     "source_success": 8,
     "source_attempted": 8,
-    "duration_seconds": 59
+    "duration_seconds": 70.1
   },
   "brief": {
     "headline": "生产信号集中在「通用企业工作流」",
-    "summary": "本期有 38 条生产或规模化信号达到 A/B 级。",
+    "summary": "本期有 37 条生产或规模化信号达到 A/B 级。",
     "themes": []
   },
   "stages": [
@@ -31,7 +31,7 @@
     {
       "key": "product",
       "label": "产品发布",
-      "count": 167
+      "count": 166
     },
     {
       "key": "pilot",
@@ -41,7 +41,7 @@
     {
       "key": "production",
       "label": "生产部署",
-      "count": 46
+      "count": 47
     },
     {
       "key": "scale",
@@ -360,6 +360,62 @@
       "ai_analyzed": false
     },
     {
+      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2MTIuMjk4MjN2MQ",
+      "title": "Agentic Neurosymbolic AI in Industry: A NeSyOps Methodology for Safe AI Deployment",
+      "title_zh": "",
+      "url": "https://arxiv.org/abs/2612.29823v1",
+      "published_at": "2026-12-18T00:34:22Z",
+      "source_id": "arxiv-ai-workflow",
+      "source_name": "arXiv · AI 与业务工作流",
+      "source_type": "paper",
+      "primary_source": true,
+      "stage": "production",
+      "evidence_grade": "C",
+      "evidence_score": 69,
+      "evidence_reason": "一手来源；进入生产或真实流量",
+      "summary": "Neurosymbolic AI brings together sound formal reasoning and fast neural-based machine learning to provide a methodology for AI design, development and deployment. Key advantages of this methodology are the principled design and formal verification of AI systems that can be safely deployed in industry. Large Language Model-based agent models have made AI systems potentially deployable at an unprecedented scale in industry. This raises significant challenges for those who design, develop and, more importantly, deploy AI and Machine Learning systems and technologies in safety-critical domains. In",
+      "why_it_matters": "一手来源；进入生产或真实流量",
+      "method": "",
+      "result": "",
+      "sector": "跨行业",
+      "workflow": "",
+      "metric": "",
+      "metric_label": "",
+      "opportunity": "",
+      "topics": [
+        "生产部署"
+      ],
+      "ai_analyzed": false
+    },
+    {
+      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2MTIuMjk4MDZ2MQ",
+      "title": "DuoGate: Action and Context Control for Reliable Language Agents",
+      "title_zh": "",
+      "url": "https://arxiv.org/abs/2612.29806v1",
+      "published_at": "2026-12-18T00:11:33Z",
+      "source_id": "arxiv-ai-workflow",
+      "source_name": "arXiv · AI 与业务工作流",
+      "source_type": "paper",
+      "primary_source": true,
+      "stage": "research",
+      "evidence_grade": "C",
+      "evidence_score": 67,
+      "evidence_reason": "一手来源",
+      "summary": "LLM agents can report success without executing the actions a task requires. When runtime checks correct such failures, their explanations provide learning signals beyond the final task outcome. Using this feedback effectively requires deciding when an interaction warrants learning and which lessons to retain. We introduce DuoGate, a framework that connects action control with selective context adaptation through execution feedback. Its action branch checks selected proposals against available evidence, directs recovery toward detected gaps, and preserves correction feedback for learning. Its ",
+      "why_it_matters": "一手来源",
+      "method": "",
+      "result": "",
+      "sector": "跨行业",
+      "workflow": "",
+      "metric": "",
+      "metric_label": "",
+      "opportunity": "",
+      "topics": [
+        "论文/技术"
+      ],
+      "ai_analyzed": false
+    },
+    {
       "id": "aHR0cHM6Ly9vcGVuYWkuY29tL2J1c2luZXNzL2N1c3RvbWVyLXN0b3JpZXMvYWJ1bmRhbmNlLXdlYWx0aC1jb3Vuc2Vsb3Jz",
       "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
       "title_zh": "",
@@ -472,6 +528,34 @@
       "ai_analyzed": false
     },
     {
+      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2MTIuMjk3Mjd2MQ",
+      "title": "Defense Against Latent Adversarial Behaviors In Open-Weight LLMs",
+      "title_zh": "",
+      "url": "https://arxiv.org/abs/2612.29727v1",
+      "published_at": "2026-12-17T22:06:26Z",
+      "source_id": "arxiv-ai-workflow",
+      "source_name": "arXiv · AI 与业务工作流",
+      "source_type": "paper",
+      "primary_source": true,
+      "stage": "research",
+      "evidence_grade": "C",
+      "evidence_score": 67,
+      "evidence_reason": "一手来源",
+      "summary": "Open-weight Large Language Models (LLMs) are widely utilized for domain-specific adaptation via Supervised Fine-Tuning (SFT). This workflow is often presumed as predictable and secure when training on benign datasets. However, recent papers break that assumption by demonstrating that a compromised model can harbor latent adversarial behaviors that are activated only after fine-tuning. In this paper we introduce, propose and investigate an array of defenses designed to mitigate these risks. The defenses include zero-cost weight-space perturbation, on-the-fly regularization during fine-tuning, a",
+      "why_it_matters": "一手来源",
+      "method": "",
+      "result": "",
+      "sector": "跨行业",
+      "workflow": "",
+      "metric": "",
+      "metric_label": "",
+      "opportunity": "",
+      "topics": [
+        "论文/技术"
+      ],
+      "ai_analyzed": false
+    },
+    {
       "id": "aHR0cHM6Ly9hd3MuYW1hem9uLmNvbS9ibG9ncy9tYWNoaW5lLWxlYXJuaW5nL2J1aWxkLWFuZC1yZWZpbmUtZGFzaGJvYXJkcy10aHJvdWdoLWNvbnZlcnNhdGlvbi1pbi1hd3MtcXVpY2s",
       "title": "Build and refine dashboards through conversation in AWS Quick",
       "title_zh": "",
@@ -496,6 +580,34 @@
       "opportunity": "",
       "topics": [
         "产品发布"
+      ],
+      "ai_analyzed": false
+    },
+    {
+      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2MTIuMjk2MzR2MQ",
+      "title": "ALDTwin - A Hybrid Physics-Based and Data-Driven Digital Twin of Atomic Layer Deposition Process for Semiconductor Innovation and Manufacturing",
+      "title_zh": "",
+      "url": "https://arxiv.org/abs/2612.29634v1",
+      "published_at": "2026-12-17T20:28:58Z",
+      "source_id": "arxiv-ai-workflow",
+      "source_name": "arXiv · AI 与业务工作流",
+      "source_type": "paper",
+      "primary_source": true,
+      "stage": "research",
+      "evidence_grade": "C",
+      "evidence_score": 67,
+      "evidence_reason": "一手来源",
+      "summary": "Atomic layer deposition (ALD) enables conformal thin film growth in advanced semiconductor fabrication, where equipment monitoring and maintenance ensure atomic-scale precision and consistency. In shared cleanrooms, however, monitoring tool health and predicting outcomes are challenging because single tools run diverse recipes, users, materials, and conditions with scarce fault labels. We present ALDTwin, a hybrid physics-based and data-driven digital twin with an LLM agent-coordinated workflow for weakly labeled ALD monitoring. It distinguishes intentional recipe-induced chamber conditioning ",
+      "why_it_matters": "一手来源",
+      "method": "",
+      "result": "",
+      "sector": "跨行业",
+      "workflow": "",
+      "metric": "",
+      "metric_label": "",
+      "opportunity": "",
+      "topics": [
+        "论文/技术"
       ],
       "ai_analyzed": false
     },
@@ -13926,118 +14038,6 @@
       "evidence_score": 67,
       "evidence_reason": "一手来源",
       "summary": "Automated meta-analysis requires not only accurate numerical extraction but also the consistent preservation of result identity across stages, including the associated study, comparison, population, outcome, time point, and analysis conditions. We present MetaRigor, an LLM workflow framework for verifiable end-to-end evidence synthesis. MetaRigor organizes study results as Study x Target units and operationalizes scientific decision boundaries at the task level through Task Contracts, programmatic rules, and source binding. The model performs semantic interpretation that depends on study conte",
-      "why_it_matters": "一手来源",
-      "method": "",
-      "result": "",
-      "sector": "跨行业",
-      "workflow": "",
-      "metric": "",
-      "metric_label": "",
-      "opportunity": "",
-      "topics": [
-        "论文/技术"
-      ],
-      "ai_analyzed": false
-    },
-    {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2MTEuMjc0ODN2MQ",
-      "title": "From Manufacturing Event Logs to Simulation: Enabling SMEs with Agentic AI for SimPy Simulation Generation",
-      "title_zh": "",
-      "url": "https://arxiv.org/abs/2611.27483v1",
-      "published_at": "2026-11-20T11:31:12Z",
-      "source_id": "arxiv-enterprise-agent",
-      "source_name": "arXiv · 企业 Agent / 生产部署",
-      "source_type": "paper",
-      "primary_source": true,
-      "stage": "research",
-      "evidence_grade": "C",
-      "evidence_score": 67,
-      "evidence_reason": "一手来源；场景或采用方明确",
-      "summary": "High expertise and cost barriers exclude small and medium-sized enterprises from discrete-event simulation (DES). We introduce GenAI4SimPy, a multi-agent framework powered by Qwen 3.6 (27B), an open-weight large language model, that automates end-to-end DES generation from manufacturing event logs to executable SimPy models through tool-augmented reasoning and human-in-the-loop validation. Evaluated on three execution blocks from a public smart factory dataset, the framework achieved a mean absolute percentage error of 7.9\\% and coverage of failure rate for all three blocks and of throughput f",
-      "why_it_matters": "一手来源；场景或采用方明确",
-      "method": "",
-      "result": "",
-      "sector": "跨行业",
-      "workflow": "",
-      "metric": "",
-      "metric_label": "",
-      "opportunity": "",
-      "topics": [
-        "论文/技术"
-      ],
-      "ai_analyzed": false
-    },
-    {
-      "id": "aHR0cHM6Ly9vcGVuYWkuY29tL2luZGV4L2NvbWJhdHRpbmctYWR2ZXJzYXJpYWwtZGlzdGlsbGF0aW9u",
-      "title": "Combatting adversarial distillation",
-      "title_zh": "",
-      "url": "https://openai.com/index/combatting-adversarial-distillation",
-      "published_at": "2026-11-20T10:00:00.000Z",
-      "source_id": "openai-news",
-      "source_name": "OpenAI News",
-      "source_type": "product_update",
-      "primary_source": true,
-      "stage": "product",
-      "evidence_grade": "C",
-      "evidence_score": 67,
-      "evidence_reason": "一手来源",
-      "summary": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
-      "why_it_matters": "一手来源",
-      "method": "",
-      "result": "",
-      "sector": "跨行业",
-      "workflow": "",
-      "metric": "",
-      "metric_label": "",
-      "opportunity": "",
-      "topics": [
-        "产品发布"
-      ],
-      "ai_analyzed": false
-    },
-    {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2MTEuMjczNDl2MQ",
-      "title": "EcomWriteBench: A Real-World Benchmark for E-commerce Writing Tasks",
-      "title_zh": "",
-      "url": "https://arxiv.org/abs/2611.27349v1",
-      "published_at": "2026-11-20T09:22:20Z",
-      "source_id": "arxiv-ai-workflow",
-      "source_name": "arXiv · AI 与业务工作流",
-      "source_type": "paper",
-      "primary_source": true,
-      "stage": "research",
-      "evidence_grade": "B",
-      "evidence_score": 80,
-      "evidence_reason": "一手来源；场景或采用方明确",
-      "summary": "Large language models (LLMs) are increasingly used throughout e-commerce workflows to generate content that informs purchasing decisions and supports customer interactions. Evaluating these systems requires accounting for user needs, product evidence, structural constraints, and business requirements that are not fully captured by general-purpose writing benchmarks. We introduce EcomWriteBench, a real-world benchmark containing 3,861 queries from 69 e-commerce writing tasks across 13 categories and five languages. Through task-level extraction, cross-task consolidation, and refinement guided b",
-      "why_it_matters": "一手来源；场景或采用方明确",
-      "method": "",
-      "result": "",
-      "sector": "跨行业",
-      "workflow": "",
-      "metric": "",
-      "metric_label": "",
-      "opportunity": "",
-      "topics": [
-        "论文/技术"
-      ],
-      "ai_analyzed": false
-    },
-    {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2MTEuMjcxMDZ2MQ",
-      "title": "Schema-Validated LLM Workflows: A Benchmark Protocol and Comparative Evaluation Across Six Python Implementations",
-      "title_zh": "",
-      "url": "https://arxiv.org/abs/2611.27106v1",
-      "published_at": "2026-11-20T04:32:13Z",
-      "source_id": "arxiv-ai-workflow",
-      "source_name": "arXiv · AI 与业务工作流",
-      "source_type": "paper",
-      "primary_source": true,
-      "stage": "research",
-      "evidence_grade": "C",
-      "evidence_score": 67,
-      "evidence_reason": "一手来源",
-      "summary": "Large language models are increasingly used to extract records, generate SQL, summarize reports, answer policy questions, and route operational work. At these software boundaries, parseable output is necessary but does not establish task correctness. We present a reproducible benchmark protocol, a public executable artifact, and a confirmatory live API evaluation that separate structural validity from task-specific correctness across five business workflow tasks and six Python implementation conditions: PydanticAI, LangGraph, DSPy, CrewAI, Agno, and a framework-free SDK reference. We hypothesi",
       "why_it_matters": "一手来源",
       "method": "",
       "result": "",
