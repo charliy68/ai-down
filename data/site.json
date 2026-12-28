@@ -1,21 +1,21 @@
 {
   "meta": {
     "name": "AI快讯雷达",
-    "generated_at": "2026-12-27T02:46:01.580Z",
+    "generated_at": "2026-12-28T03:09:25.104Z",
     "timezone": "Asia/Shanghai",
     "site_url": "https://radar.yuedu.biz",
     "schedule": "07:30",
     "health": "ok",
     "stale_after_hours": 30,
     "raw_count": 167,
-    "shortlisted_count": 31,
-    "inserted_count": 31,
+    "shortlisted_count": 28,
+    "inserted_count": 28,
     "total_items": 500,
     "strong_items": 38,
-    "paper_items": 288,
+    "paper_items": 287,
     "source_success": 8,
     "source_attempted": 8,
-    "duration_seconds": 74.9
+    "duration_seconds": 65.3
   },
   "brief": {
     "headline": "生产信号集中在「通用企业工作流」",
@@ -26,12 +26,12 @@
     {
       "key": "research",
       "label": "论文/技术",
-      "count": 264
+      "count": 263
     },
     {
       "key": "product",
       "label": "产品发布",
-      "count": 173
+      "count": 174
     },
     {
       "key": "pilot",
@@ -51,6 +51,34 @@
   ],
   "trends": [],
   "items": [
+    {
+      "id": "aHR0cHM6Ly9naXRodWIuY29tL2NyZXdBSUluYy9jcmV3QUkvcmVsZWFzZXMvdGFnLzEuMTUuNTY",
+      "title": "crewAIInc/crewAI 1.15.56",
+      "title_zh": "",
+      "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.56",
+      "published_at": "2026-12-27T21:56:28Z",
+      "source_id": "github-agent-releases",
+      "source_name": "GitHub · Agent 框架版本发布",
+      "source_type": "product_update",
+      "primary_source": true,
+      "stage": "product",
+      "evidence_grade": "C",
+      "evidence_score": 67,
+      "evidence_reason": "一手来源",
+      "summary": " What's Changed Features - Add model notes under LLM list items. - Add individual settings for models in the LLM object. Bug Fixes - Fix project files from replacing NumPy and other libraries during deployment checks. - Harden create_model_from_schema against untrusted schemas. - Fix SeleniumScrapingTool to send cookies only to its own site. - Ensure a planned chat turn retains its tool results and can utilize earlier results. Documentation - Update snapshot and changelog for v1.15.55. Contributors @Vidit-Ostwal, @joaomdmoura",
+      "why_it_matters": "一手来源",
+      "method": "",
+      "result": "",
+      "sector": "跨行业",
+      "workflow": "",
+      "metric": "",
+      "metric_label": "",
+      "opportunity": "",
+      "topics": [
+        "产品发布"
+      ],
+      "ai_analyzed": false
+    },
     {
       "id": "aHR0cHM6Ly9naXRodWIuY29tL2xhbmdjaGFpbi1haS9sYW5nY2hhaW4vcmVsZWFzZXMvdGFnL2xhbmdjaGFpbi1jb3JlJTNEJTNEMS45Ljc",
       "title": "langchain-ai/langchain langchain-core==1.9.7",
@@ -14010,34 +14038,6 @@
       "evidence_score": 67,
       "evidence_reason": "一手来源",
       "summary": "LLM-powered agents execute tasks through interdependent LLM calls interleaved with tool executions, making end-to-end Job Completion Time (JCT) a central serving objective. Our measurements reveal that the dominant LLM inference bottleneck shifts from decoding latency at low concurrency to queueing delay at high concurrency. Speculative Decoding (SD) accelerates decoding but may degrade performance under heavy load. Dynamic arrivals and intermittent tool executions cause batch-size fluctuations in online agent serving. Existing Adaptive Speculative Decoding (ASD) approaches rely on reactive fe",
-      "why_it_matters": "一手来源",
-      "method": "",
-      "result": "",
-      "sector": "跨行业",
-      "workflow": "",
-      "metric": "",
-      "metric_label": "",
-      "opportunity": "",
-      "topics": [
-        "论文/技术"
-      ],
-      "ai_analyzed": false
-    },
-    {
-      "id": "aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2MTEuMzg0NTV2MQ",
-      "title": "BRIEF: An Evidence-Assessed Repair-Intent Interface for LLM-Based Program Repair",
-      "title_zh": "",
-      "url": "https://arxiv.org/abs/2611.38455v1",
-      "published_at": "2026-11-28T02:48:30Z",
-      "source_id": "arxiv-ai-workflow",
-      "source_name": "arXiv · AI 与业务工作流",
-      "source_type": "paper",
-      "primary_source": true,
-      "stage": "research",
-      "evidence_grade": "C",
-      "evidence_score": 67,
-      "evidence_reason": "一手来源",
-      "summary": "Large language models (LLMs) have substantially advanced automated program repair (APR). Recent approaches further externalize pre-repair reasoning as diagnoses, plans, or repair hypotheses, but such guidance is typically consumed within the workflow that creates it and may be unsupported, incomplete, or inconsistent before patch generation begins. Repair intent should instead be reusable across repair backends and assessable before a backend acts on it. We introduce BRIEF, an evidence-guided repair harness that externalizes repair intent as a backend-decoupled, evidence-assessed interface. BR",
       "why_it_matters": "一手来源",
       "method": "",
       "result": "",
